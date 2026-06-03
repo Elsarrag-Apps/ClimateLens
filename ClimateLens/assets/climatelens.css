@@ -1,0 +1,25 @@
+.stApp {
+    background-color: #0D1117;
+    color: #E2E6F0;
+}
+.cl-card {
+    background: #13161D;
+    padding: 1.5rem;
+    border-radius: 18px;
+    border: 1px solid #2A2F3A;
+    min-height: 170px;
+}
+.cl-title {
+    font-size: 3.4rem;
+    font-weight: 800;
+    color: #4FC3F7;
+    margin-bottom: 0;
+}
+.cl-subtitle {
+    font-size: 1.35rem;
+    color: #34D399;
+    margin-top: 0;
+}
+.cl-muted {
+    color: #AAB2C0;
+}
